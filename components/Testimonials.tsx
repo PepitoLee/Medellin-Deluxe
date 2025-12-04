@@ -16,24 +16,24 @@ const Testimonials: React.FC = () => {
       <div className="container mx-auto px-6 relative z-10">
         <div className="flex flex-col items-center justify-center max-w-4xl mx-auto text-center">
           <Quote className="text-pink-500 w-12 h-12 mb-8 opacity-50" />
-          
+
           <h2 className="font-display text-2xl md:text-3xl text-white mb-12 tracking-wide">
-            CLIENT <span className="text-gold-400">EXPERIENCES</span>
+            EXPERIENCIAS DE <span className="text-gold-400">CLIENTES</span>
           </h2>
-          
+
           <div className="relative">
             <div className="absolute -left-10 top-0 text-6xl text-white/5 font-serif">"</div>
             <p className="text-xl md:text-2xl font-serif italic text-gray-300 leading-relaxed mb-8">
-              As an international businessman visiting Medellín, I value discretion and quality. This establishment exceeded my expectations in both areas. The private setting and professional service made my stay truly exceptional.
+              Como empresario internacional visitando Medellín, valoro la discreción y la calidad. Este establecimiento superó mis expectativas en ambos aspectos. El ambiente privado y el servicio profesional hicieron de mi estadía algo verdaderamente excepcional.
             </p>
             <div className="absolute -right-10 bottom-0 text-6xl text-white/5 font-serif">"</div>
           </div>
-          
+
           <div className="flex flex-col items-center">
-            <span className="text-white font-display uppercase tracking-widest text-sm mb-1">James T.</span>
-            <span className="text-gold-400 text-xs uppercase tracking-wider">United States</span>
+            <span className="text-white font-display uppercase tracking-widest text-sm mb-1">Carlos M.</span>
+            <span className="text-gold-400 text-xs uppercase tracking-wider">España</span>
           </div>
-          
+
           {/* Pagination dots simulation */}
           <div className="flex gap-3 mt-12">
             <div className="w-12 h-1 bg-pink-500 rounded-full"></div>

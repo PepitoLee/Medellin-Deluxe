@@ -6,7 +6,7 @@ const Footer: React.FC = () => {
     <footer className="bg-purple-950 pt-20 pb-10 border-t border-white/5">
       <div className="container mx-auto px-6">
         <div className="flex flex-col md:flex-row justify-between items-start mb-16 gap-12">
-          
+
           {/* Logo Brand */}
           <div className="flex items-center gap-3">
              <div className="w-12 h-12 rounded-full border border-gold-400/30 flex items-center justify-center bg-purple-950">
@@ -21,28 +21,28 @@ const Footer: React.FC = () => {
           {/* Links */}
           <div className="flex gap-20">
             <div>
-              <h3 className="text-white font-display text-sm uppercase tracking-widest mb-6 border-l-2 border-pink-500 pl-3">Services</h3>
+              <h3 className="text-white font-display text-sm uppercase tracking-widest mb-6 border-l-2 border-pink-500 pl-3">Servicios</h3>
               <ul className="space-y-4">
-                <li><a href="#services" className="text-gray-500 hover:text-gold-400 transition-colors text-sm">Private Sessions</a></li>
-                <li><a href="#services" className="text-gray-500 hover:text-gold-400 transition-colors text-sm">Executive Packages</a></li>
-                <li><a href="#services" className="text-gray-500 hover:text-gold-400 transition-colors text-sm">VIP Outcall</a></li>
+                <li><a href="#services" className="text-gray-500 hover:text-gold-400 transition-colors text-sm">Sesiones Privadas</a></li>
+                <li><a href="#services" className="text-gray-500 hover:text-gold-400 transition-colors text-sm">Paquetes Ejecutivos</a></li>
+                <li><a href="#services" className="text-gray-500 hover:text-gold-400 transition-colors text-sm">Servicio VIP a Domicilio</a></li>
               </ul>
             </div>
-            
+
             <div>
-              <h3 className="text-white font-display text-sm uppercase tracking-widest mb-6 border-l-2 border-pink-500 pl-3">Information</h3>
+              <h3 className="text-white font-display text-sm uppercase tracking-widest mb-6 border-l-2 border-pink-500 pl-3">Información</h3>
               <ul className="space-y-4">
-                <li><a href="#about" className="text-gray-500 hover:text-gold-400 transition-colors text-sm">Privacy & Discretion</a></li>
-                <li><a href="#contact" className="text-gray-500 hover:text-gold-400 transition-colors text-sm">Booking Process</a></li>
-                <li><a href="#contact" className="text-gray-500 hover:text-gold-400 transition-colors text-sm">FAQ</a></li>
+                <li><a href="#about" className="text-gray-500 hover:text-gold-400 transition-colors text-sm">Privacidad y Discreción</a></li>
+                <li><a href="#contact" className="text-gray-500 hover:text-gold-400 transition-colors text-sm">Proceso de Reserva</a></li>
+                <li><a href="#contact" className="text-gray-500 hover:text-gold-400 transition-colors text-sm">Preguntas Frecuentes</a></li>
               </ul>
             </div>
           </div>
         </div>
 
         <div className="border-t border-white/5 pt-10 text-center md:text-left flex flex-col md:flex-row justify-between items-center text-xs text-gray-600">
-          <p>© 2023 Medellín Gentlemen's Club. All rights reserved. | This is a fictional website for academic analysis only.</p>
-          <p className="mt-2 md:mt-0">This site examines cultural communication patterns and does not represent an actual business.</p>
+          <p>© 2024 Medellín Gentlemen's Club. Todos los derechos reservados.</p>
+          <p className="mt-2 md:mt-0">Servicio exclusivo para caballeros exigentes.</p>
         </div>
       </div>
     </footer>

@@ -12,7 +12,7 @@ const About: React.FC = () => {
   useEffect(() => {
     const interval = setInterval(() => {
       setCurrentImage((prev) => (prev + 1) % images.length);
-    }, 3500); // Rotate every 3.5 seconds
+    }, 3500);
 
     return () => clearInterval(interval);
   }, []);
@@ -28,22 +28,22 @@ const About: React.FC = () => {
           {/* Content Side */}
           <div className="lg:w-1/2 order-2 lg:order-1">
             <h2 className="font-display text-3xl md:text-5xl text-white mb-8">
-              PRIVATE & <span className="text-pink-500 italic font-serif">DISCREET</span>
+              PRIVADO & <span className="text-pink-500 italic font-serif">DISCRETO</span>
             </h2>
 
             <div className="space-y-6 text-gray-400 font-light leading-relaxed">
-              <h3 className="text-xl text-gold-400 font-medium tracking-wide">Your Safe Haven in Medellín</h3>
+              <h3 className="text-xl text-gold-400 font-medium tracking-wide">Tu Refugio Seguro en Medellín</h3>
 
               <p>
-                We understand that international travelers seek exceptional experiences that respect their need for privacy and exclusivity. Our private club offers a sanctuary where discerning gentlemen can unwind in complete confidence.
+                Entendemos que los viajeros internacionales buscan experiencias excepcionales que respeten su necesidad de privacidad y exclusividad. Nuestro club privado ofrece un santuario donde los caballeros más exigentes pueden relajarse con total confianza.
               </p>
 
               <p>
-                Located in an exclusive area of Medellín, our facility is designed with your discretion in mind. From private entrances to personalized sessions, every detail ensures your visit remains confidential and tailored to your preferences.
+                Ubicados en una zona exclusiva de Medellín, nuestras instalaciones están diseñadas pensando en tu discreción. Desde entradas privadas hasta sesiones personalizadas, cada detalle asegura que tu visita sea confidencial y adaptada a tus preferencias.
               </p>
 
               <p>
-                Our team is carefully selected to provide professional, attentive service while maintaining the highest standards of privacy. We specialize in accommodating the unique needs of international visitors to Colombia.
+                Nuestro equipo es cuidadosamente seleccionado para brindar un servicio profesional y atento, manteniendo los más altos estándares de privacidad. Nos especializamos en atender las necesidades únicas de visitantes internacionales en Colombia.
               </p>
 
               <div className="pt-6">
@@ -51,7 +51,7 @@ const About: React.FC = () => {
                   href="#contact"
                   className="inline-block text-sm uppercase tracking-widest text-gold-400 border-b border-gold-400/30 pb-1 hover:text-pink-500 hover:border-pink-500 transition-all duration-300"
                 >
-                  Request Information
+                  Solicitar Información
                 </a>
               </div>
             </div>
@@ -66,7 +66,7 @@ const About: React.FC = () => {
                 <img
                   key={src}
                   src={src}
-                  alt={`Exclusive Colombian Experience ${index + 1}`}
+                  alt={`Experiencia Colombiana Exclusiva ${index + 1}`}
                   className={`absolute inset-0 w-full h-full object-cover transition-all duration-1000 ease-in-out ${
                     index === currentImage
                       ? 'opacity-100 scale-100'
@@ -80,7 +80,7 @@ const About: React.FC = () => {
 
               {/* Image Label */}
               <div className="absolute bottom-4 left-4 md:bottom-8 md:left-8 border-l-2 border-pink-500 pl-3 md:pl-4 z-10">
-                <p className="text-white font-display text-base md:text-lg">Premium Experience</p>
+                <p className="text-white font-display text-base md:text-lg">Experiencia Premium</p>
                 <p className="text-gray-400 text-[10px] md:text-xs uppercase tracking-widest">Medellín, Colombia</p>
               </div>
 
@@ -95,7 +95,7 @@ const About: React.FC = () => {
                         ? 'bg-gold-400 w-6'
                         : 'bg-white/30 hover:bg-white/50'
                     }`}
-                    aria-label={`View image ${index + 1}`}
+                    aria-label={`Ver imagen ${index + 1}`}
                   />
                 ))}
               </div>

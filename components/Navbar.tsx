@@ -14,11 +14,11 @@ const Navbar: React.FC = () => {
   }, []);
 
   const navLinks = [
-    { name: 'Home', href: '#home' },
-    { name: 'Services', href: '#services' },
-    { name: 'About', href: '#about' },
-    { name: 'Testimonials', href: '#testimonials' },
-    { name: 'Contact', href: '#contact' },
+    { name: 'Inicio', href: '#home' },
+    { name: 'Servicios', href: '#services' },
+    { name: 'Nosotros', href: '#about' },
+    { name: 'Testimonios', href: '#testimonials' },
+    { name: 'Contacto', href: '#contact' },
   ];
 
   return (
