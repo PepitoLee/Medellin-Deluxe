@@ -1,0 +1,82 @@
+import React from 'react';
+import { Armchair, HandHeart, Home } from 'lucide-react';
+
+const Services: React.FC = () => {
+  return (
+    <section id="services" className="py-24 relative bg-[#130722] overflow-hidden">
+      {/* Background Image */}
+      <div className="absolute inset-0">
+        <img
+          src="/images/services-bg.png"
+          alt=""
+          className="w-full h-full object-cover opacity-20"
+        />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#130722] via-[#130722]/90 to-[#130722]"></div>
+      </div>
+      {/* Background glow */}
+      <div className="absolute inset-0 overflow-hidden pointer-events-none">
+        <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[1000px] h-[600px] bg-purple-900/20 rounded-[100%] blur-[100px]"></div>
+        <div className="absolute top-1/4 right-1/4 w-96 h-96 bg-pink-500/10 rounded-full blur-[100px]"></div>
+      </div>
+
+      <div className="container mx-auto px-6 relative z-10">
+        <div className="text-center mb-20">
+          <h2 className="font-display text-3xl md:text-5xl text-white">
+            EXCLUSIVE <span className="text-transparent bg-clip-text bg-gradient-to-r from-gold-400 to-pink-500">SERVICES</span>
+          </h2>
+          <div className="w-24 h-1 bg-gradient-to-r from-transparent via-gold-400 to-transparent mx-auto mt-6"></div>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          {/* Card 1 */}
+          <div className="glass-card p-10 rounded-xl group hover:bg-white/5 transition-all duration-500 border border-white/5 hover:border-pink-500/30">
+            <div className="w-16 h-16 rounded-full bg-gradient-to-br from-purple-900 to-black flex items-center justify-center mb-8 group-hover:scale-110 transition-transform duration-500 border border-gold-400/20">
+              <Armchair className="text-gold-400 w-8 h-8 group-hover:text-pink-500 transition-colors" />
+            </div>
+            <h3 className="font-display text-xl text-white mb-4">Private Lounge Session</h3>
+            <p className="text-gray-400 font-light text-sm leading-relaxed mb-8">
+              Enjoy our exclusive lounge with premium amenities, refreshments, and personalized attention in a completely private setting.
+            </p>
+            <div className="flex items-end justify-between border-t border-white/10 pt-6">
+              <span className="text-2xl font-serif italic text-gold-400">$150+</span>
+              <a href="#contact" className="text-xs uppercase tracking-widest text-white hover:text-pink-500 transition-colors">Book Now</a>
+            </div>
+          </div>
+
+          {/* Card 2 - Featured */}
+          <div className="glass-card p-10 rounded-xl group hover:bg-white/5 transition-all duration-500 border border-gold-400/30 relative transform md:-translate-y-4 shadow-[0_0_50px_rgba(201,169,101,0.1)]">
+            <div className="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-gold-400 text-purple-950 text-[10px] font-bold uppercase px-4 py-1 tracking-widest rounded-full">Recommended</div>
+            <div className="w-16 h-16 rounded-full bg-gradient-to-br from-gold-600 to-gold-900 flex items-center justify-center mb-8 group-hover:scale-110 transition-transform duration-500 shadow-lg shadow-gold-400/20">
+              <HandHeart className="text-white w-8 h-8" />
+            </div>
+            <h3 className="font-display text-xl text-white mb-4">Executive Relaxation Package</h3>
+            <p className="text-gray-400 font-light text-sm leading-relaxed mb-8">
+              Our premium package includes extended private time, luxury amenities, and personalized care for the ultimate relaxation experience.
+            </p>
+            <div className="flex items-end justify-between border-t border-white/10 pt-6">
+              <span className="text-3xl font-serif italic text-gold-400 text-glow">$250+</span>
+              <a href="#contact" className="px-4 py-2 bg-pink-600/20 text-pink-400 hover:bg-pink-600 hover:text-white text-xs uppercase tracking-widest transition-all rounded-sm border border-pink-500/20">Book Now</a>
+            </div>
+          </div>
+
+          {/* Card 3 */}
+          <div className="glass-card p-10 rounded-xl group hover:bg-white/5 transition-all duration-500 border border-white/5 hover:border-pink-500/30">
+            <div className="w-16 h-16 rounded-full bg-gradient-to-br from-purple-900 to-black flex items-center justify-center mb-8 group-hover:scale-110 transition-transform duration-500 border border-gold-400/20">
+              <Home className="text-gold-400 w-8 h-8 group-hover:text-pink-500 transition-colors" />
+            </div>
+            <h3 className="font-display text-xl text-white mb-4">VIP Outcall Service</h3>
+            <p className="text-gray-400 font-light text-sm leading-relaxed mb-8">
+              Premium private relaxation delivered discreetly to your hotel or residence. Available 24/7 for your convenience and privacy.
+            </p>
+            <div className="flex items-end justify-between border-t border-white/10 pt-6">
+              <span className="text-2xl font-serif italic text-gold-400">$300+</span>
+              <a href="#contact" className="text-xs uppercase tracking-widest text-white hover:text-pink-500 transition-colors">Book Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default Services;
