@@ -58,9 +58,9 @@ const About: React.FC = () => {
           </div>
 
           {/* Image Side - Carousel */}
-          <div className="lg:w-1/2 order-1 lg:order-2 relative group">
-            <div className="absolute -inset-4 border border-gold-400/20 rounded-sm translate-x-4 translate-y-4 group-hover:translate-x-2 group-hover:translate-y-2 transition-transform duration-500"></div>
-            <div className="relative h-[500px] w-full bg-slate-900 overflow-hidden rounded-sm shadow-2xl">
+          <div className="w-full lg:w-1/2 order-1 lg:order-2 relative group">
+            <div className="absolute -inset-4 border border-gold-400/20 rounded-sm translate-x-4 translate-y-4 group-hover:translate-x-2 group-hover:translate-y-2 transition-transform duration-500 hidden md:block"></div>
+            <div className="relative h-[350px] md:h-[450px] lg:h-[500px] w-full bg-slate-900 overflow-hidden rounded-sm shadow-2xl">
               {/* Image Stack */}
               {images.map((src, index) => (
                 <img
@@ -79,13 +79,13 @@ const About: React.FC = () => {
               <div className="absolute inset-0 bg-gradient-to-t from-purple-950 via-transparent to-transparent opacity-80"></div>
 
               {/* Image Label */}
-              <div className="absolute bottom-8 left-8 border-l-2 border-pink-500 pl-4 z-10">
-                <p className="text-white font-display text-lg">Premium Experience</p>
-                <p className="text-gray-400 text-xs uppercase tracking-widest">Medellín, Colombia</p>
+              <div className="absolute bottom-4 left-4 md:bottom-8 md:left-8 border-l-2 border-pink-500 pl-3 md:pl-4 z-10">
+                <p className="text-white font-display text-base md:text-lg">Premium Experience</p>
+                <p className="text-gray-400 text-[10px] md:text-xs uppercase tracking-widest">Medellín, Colombia</p>
               </div>
 
               {/* Carousel Indicators */}
-              <div className="absolute bottom-8 right-8 flex gap-2 z-10">
+              <div className="absolute bottom-4 right-4 md:bottom-8 md:right-8 flex gap-2 z-10">
                 {images.map((_, index) => (
                   <button
                     key={index}
