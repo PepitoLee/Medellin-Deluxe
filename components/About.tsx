@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { Heart, Sparkles, Moon, Flame } from 'lucide-react';
 
 const images = [
   '/images/about-main.png',
@@ -32,26 +33,40 @@ const About: React.FC = () => {
             </h2>
 
             <div className="space-y-6 text-gray-400 font-light leading-relaxed">
-              <h3 className="text-xl text-gold-400 font-medium tracking-wide">Tu Refugio Seguro en Medellín</h3>
+              <h3 className="text-xl text-gold-400 font-medium tracking-wide flex items-center gap-2">
+                <Flame className="w-5 h-5 text-pink-500" />
+                Más que compañía... una experiencia inolvidable
+                <Sparkles className="w-5 h-5 text-gold-400" />
+              </h3>
 
-              <p>
-                Entendemos que los viajeros internacionales buscan experiencias excepcionales que respeten su necesidad de privacidad y exclusividad. Nuestro club privado ofrece un santuario donde los caballeros más exigentes pueden relajarse con total confianza.
+              <p className="flex items-start gap-3">
+                <Heart className="w-5 h-5 text-pink-500 mt-1 flex-shrink-0" />
+                <span>
+                  Entendemos que los viajeros internacionales buscan experiencias excepcionales y pasarla solo es aburrido... 😏 Por eso ponemos a tu disposición modelos encantadoras que te guiarán en tu estadía en nuestra hermosa ciudad.
+                </span>
               </p>
 
-              <p>
-                Ubicados en una zona exclusiva de Medellín, nuestras instalaciones están diseñadas pensando en tu discreción. Desde entradas privadas hasta sesiones personalizadas, cada detalle asegura que tu visita sea confidencial y adaptada a tus preferencias.
+              <p className="flex items-start gap-3">
+                <Moon className="w-5 h-5 text-purple-400 mt-1 flex-shrink-0" />
+                <span>
+                  Porque viajar también es disfrutar de algo más que un simple acompañamiento 🥰 Nuestras anfitrionas saben cómo hacer que cada momento sea especial, íntimo y lleno de química...
+                </span>
               </p>
 
-              <p>
-                Nuestro equipo es cuidadosamente seleccionado para brindar un servicio profesional y atento, manteniendo los más altos estándares de privacidad. Nos especializamos en atender las necesidades únicas de visitantes internacionales en Colombia.
+              <p className="flex items-start gap-3">
+                <Sparkles className="w-5 h-5 text-gold-400 mt-1 flex-shrink-0" />
+                <span>
+                  Nuestros servicios son completamente seguros y discretos 🔐 Cada una de nuestras anfitrionas está capacitada para brindarte exactamente el servicio que necesitas... y quizás un poco más 😉
+                </span>
               </p>
 
               <div className="pt-6">
                 <a
                   href="#contact"
-                  className="inline-block text-sm uppercase tracking-widest text-gold-400 border-b border-gold-400/30 pb-1 hover:text-pink-500 hover:border-pink-500 transition-all duration-300"
+                  className="inline-flex items-center gap-2 text-sm uppercase tracking-widest text-gold-400 border-b border-gold-400/30 pb-1 hover:text-pink-500 hover:border-pink-500 transition-all duration-300 group"
                 >
-                  Solicitar Información
+                  <span>Descubre más</span>
+                  <Heart className="w-4 h-4 group-hover:scale-125 transition-transform" />
                 </a>
               </div>
             </div>

@@ -22,16 +22,16 @@ const Hero: React.FC = () => {
       <div className="container mx-auto px-6 relative z-10 pt-20">
         <div className="max-w-4xl mx-auto text-center md:text-left md:mx-0">
           <div className="inline-block mb-4 px-3 py-1 border border-gold-400/30 rounded-full bg-purple-950/30 backdrop-blur-sm">
-            <span className="text-[10px] uppercase tracking-[0.3em] text-gold-200">Privado & Confidencial</span>
+            <span className="text-[10px] uppercase tracking-[0.3em] text-gold-200">Bienvenido a Medellín</span>
           </div>
 
           <h1 className="font-display font-medium text-4xl md:text-6xl lg:text-7xl leading-tight text-white mb-6">
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-pink-500 to-gold-400 italic font-serif pr-2">RELAJACIÓN</span> EXCLUSIVA <br />
-            PARA CABALLEROS EXIGENTES EN MEDELLÍN
+            Disfruta tu estadía en esta hermosa ciudad, <br />
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-pink-500 to-gold-400 italic font-serif">te acompañamos en todo momento</span>
           </h1>
 
           <p className="font-sans font-light text-gray-300 text-lg md:text-xl max-w-2xl mb-10 leading-relaxed md:ml-1 border-l-2 border-pink-500/50 pl-6">
-            Experimenta bienestar privado premium en un ambiente discreto y exclusivo diseñado para visitantes internacionales. Tu comodidad, privacidad y satisfacción son nuestra máxima prioridad.
+            Experimenta nuestros servicios de acompañamiento premium en todo momento a donde vayas y siéntete seguro para disfrutar tu estadía en Medellín como nunca antes lo has vivido.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4">

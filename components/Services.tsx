@@ -33,13 +33,13 @@ const Services: React.FC = () => {
             <div className="w-16 h-16 rounded-full bg-gradient-to-br from-purple-900 to-black flex items-center justify-center mb-8 group-hover:scale-110 transition-transform duration-500 border border-gold-400/20">
               <Armchair className="text-gold-400 w-8 h-8 group-hover:text-pink-500 transition-colors" />
             </div>
-            <h3 className="font-display text-xl text-white mb-4">Sesión Privada en Lounge</h3>
+            <h3 className="font-display text-xl text-white mb-4">Acompañamiento en tours</h3>
             <p className="text-gray-400 font-light text-sm leading-relaxed mb-8">
-              Disfruta de nuestro exclusivo lounge con amenidades premium, bebidas selectas y atención personalizada en un ambiente completamente privado.
+              Si estás pensando en conocer la ciudad pero no quieres sentirte solo y quieres compañía de una anfitriona que te guiará a conocer mejor la ciudad y estará contigo a donde la lleves.
             </p>
             <div className="flex items-end justify-between border-t border-white/10 pt-6">
               <span className="text-2xl font-serif italic text-gold-400">$150+</span>
-              <a href="#contact" className="text-xs uppercase tracking-widest text-white hover:text-pink-500 transition-colors">Reservar</a>
+              <a href="#contact" className="text-xs uppercase tracking-widest text-white hover:text-pink-500 transition-colors">Conoce a las modelos</a>
             </div>
           </div>
 
@@ -49,13 +49,13 @@ const Services: React.FC = () => {
             <div className="w-16 h-16 rounded-full bg-gradient-to-br from-gold-600 to-gold-900 flex items-center justify-center mb-8 group-hover:scale-110 transition-transform duration-500 shadow-lg shadow-gold-400/20">
               <HandHeart className="text-white w-8 h-8" />
             </div>
-            <h3 className="font-display text-xl text-white mb-4">Paquete Relajación Ejecutiva</h3>
+            <h3 className="font-display text-xl text-white mb-4">Masajes de relajación profundo</h3>
             <p className="text-gray-400 font-light text-sm leading-relaxed mb-8">
-              Nuestro paquete premium incluye tiempo privado extendido, amenidades de lujo y atención personalizada para la experiencia de relajación definitiva.
+              Un masaje premium y encantador para relajar mente y cuerpo con una de nuestras modelos terapeutas donde conectará contigo con total confianza.
             </p>
             <div className="flex items-end justify-between border-t border-white/10 pt-6">
               <span className="text-3xl font-serif italic text-gold-400 text-glow">$250+</span>
-              <a href="#contact" className="px-4 py-2 bg-pink-600/20 text-pink-400 hover:bg-pink-600 hover:text-white text-xs uppercase tracking-widest transition-all rounded-sm border border-pink-500/20">Reservar</a>
+              <a href="#contact" className="px-4 py-2 bg-pink-600/20 text-pink-400 hover:bg-pink-600 hover:text-white text-xs uppercase tracking-widest transition-all rounded-sm border border-pink-500/20">Conoce a las modelos</a>
             </div>
           </div>
 
@@ -64,13 +64,13 @@ const Services: React.FC = () => {
             <div className="w-16 h-16 rounded-full bg-gradient-to-br from-purple-900 to-black flex items-center justify-center mb-8 group-hover:scale-110 transition-transform duration-500 border border-gold-400/20">
               <Home className="text-gold-400 w-8 h-8 group-hover:text-pink-500 transition-colors" />
             </div>
-            <h3 className="font-display text-xl text-white mb-4">Servicio VIP a Domicilio</h3>
+            <h3 className="font-display text-xl text-white mb-4">Cena romántica</h3>
             <p className="text-gray-400 font-light text-sm leading-relaxed mb-8">
-              Relajación privada premium entregada discretamente en tu hotel o residencia. Disponible 24/7 para tu conveniencia y privacidad.
+              Estás pensando en salir a cenar y quieres compañía de una modelo para pasar un momento agradable de risas y buena conversación donde ella tomará el papel y será más que una amiga.
             </p>
             <div className="flex items-end justify-between border-t border-white/10 pt-6">
               <span className="text-2xl font-serif italic text-gold-400">$300+</span>
-              <a href="#contact" className="text-xs uppercase tracking-widest text-white hover:text-pink-500 transition-colors">Reservar</a>
+              <a href="#contact" className="text-xs uppercase tracking-widest text-white hover:text-pink-500 transition-colors">Conoce a las modelos</a>
             </div>
           </div>
         </div>
