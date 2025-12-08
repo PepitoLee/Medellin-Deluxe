@@ -1,5 +1,4 @@
 import React, { useState, useEffect } from 'react';
-import { Heart, Sparkles, Moon, Flame } from 'lucide-react';
 
 const images = [
   '/images/about-main.png',
@@ -33,40 +32,16 @@ const About: React.FC = () => {
             </h2>
 
             <div className="space-y-6 text-gray-400 font-light leading-relaxed">
-              <h3 className="text-xl text-gold-400 font-medium tracking-wide flex items-center gap-2">
-                <Flame className="w-5 h-5 text-pink-500" />
-                Más que compañía... una experiencia inolvidable
-                <Sparkles className="w-5 h-5 text-gold-400" />
-              </h3>
-
-              <p className="flex items-start gap-3">
-                <Heart className="w-5 h-5 text-pink-500 mt-1 flex-shrink-0" />
-                <span>
-                  Entendemos que los viajeros internacionales buscan experiencias excepcionales y pasarla solo es aburrido... 😏 Por eso ponemos a tu disposición modelos encantadoras que te guiarán en tu estadía en nuestra hermosa ciudad.
-                </span>
-              </p>
-
-              <p className="flex items-start gap-3">
-                <Moon className="w-5 h-5 text-purple-400 mt-1 flex-shrink-0" />
-                <span>
-                  Porque viajar también es disfrutar de algo más que un simple acompañamiento 🥰 Nuestras anfitrionas saben cómo hacer que cada momento sea especial, íntimo y lleno de química...
-                </span>
-              </p>
-
-              <p className="flex items-start gap-3">
-                <Sparkles className="w-5 h-5 text-gold-400 mt-1 flex-shrink-0" />
-                <span>
-                  Nuestros servicios son completamente seguros y discretos 🔐 Cada una de nuestras anfitrionas está capacitada para brindarte exactamente el servicio que necesitas... y quizás un poco más 😉
-                </span>
+              <p>
+                Entendemos que los viajeros internacionales buscan experiencias excepcionales y pasarla solo es aburrido por eso que ponemos a disposición de modelos que te guiarán en tu estadía en nuestra hermosa ciudad también es disfrutar de algo más que un acompañamiento🥰 nuestros servicios son seguros y nuestras anfitrionas están capacitadas para brindarte el servicio que necesitas
               </p>
 
               <div className="pt-6">
                 <a
                   href="#contact"
-                  className="inline-flex items-center gap-2 text-sm uppercase tracking-widest text-gold-400 border-b border-gold-400/30 pb-1 hover:text-pink-500 hover:border-pink-500 transition-all duration-300 group"
+                  className="inline-block text-sm uppercase tracking-widest text-gold-400 border-b border-gold-400/30 pb-1 hover:text-pink-500 hover:border-pink-500 transition-all duration-300"
                 >
-                  <span>Descubre más</span>
-                  <Heart className="w-4 h-4 group-hover:scale-125 transition-transform" />
+                  Solicitar Información
                 </a>
               </div>
             </div>
