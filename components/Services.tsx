@@ -1,5 +1,4 @@
 import React from 'react';
-import { Armchair, HandHeart, Home } from 'lucide-react';
 
 const Services: React.FC = () => {
   return (
@@ -29,10 +28,12 @@ const Services: React.FC = () => {
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {/* Card 1 */}
-          <div className="glass-card p-10 rounded-xl group hover:bg-white/5 transition-all duration-500 border border-white/5 hover:border-pink-500/30">
-            <div className="w-16 h-16 rounded-full bg-gradient-to-br from-purple-900 to-black flex items-center justify-center mb-8 group-hover:scale-110 transition-transform duration-500 border border-gold-400/20">
-              <Armchair className="text-gold-400 w-8 h-8 group-hover:text-pink-500 transition-colors" />
+          <div className="glass-card rounded-xl group hover:bg-white/5 transition-all duration-500 border border-white/5 hover:border-pink-500/30 overflow-hidden">
+            <div className="relative h-48 overflow-hidden">
+              <img src="/images/3.jpg" alt="Acompañamiento en tours" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+              <div className="absolute inset-0 bg-gradient-to-t from-purple-950 to-transparent"></div>
             </div>
+            <div className="p-8">
             <h3 className="font-display text-xl text-white mb-4">Acompañamiento en tours</h3>
             <p className="text-gray-400 font-light text-sm leading-relaxed mb-8">
               Si estás pensando en conocer la ciudad pero no quieres sentirte solo y quieres compañía de una anfitriona que te guiará a conocer mejor la ciudad y estará contigo a donde la lleves.
@@ -41,14 +42,17 @@ const Services: React.FC = () => {
               <span className="text-2xl font-serif italic text-gold-400">$150+</span>
               <a href="#contact" className="text-xs uppercase tracking-widest text-white hover:text-pink-500 transition-colors">Conoce a las modelos</a>
             </div>
+            </div>
           </div>
 
           {/* Card 2 - Featured */}
-          <div className="glass-card p-10 rounded-xl group hover:bg-white/5 transition-all duration-500 border border-gold-400/30 relative transform md:-translate-y-4 shadow-[0_0_50px_rgba(201,169,101,0.1)]">
-            <div className="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-gold-400 text-purple-950 text-[10px] font-bold uppercase px-4 py-1 tracking-widest rounded-full">Recomendado</div>
-            <div className="w-16 h-16 rounded-full bg-gradient-to-br from-gold-600 to-gold-900 flex items-center justify-center mb-8 group-hover:scale-110 transition-transform duration-500 shadow-lg shadow-gold-400/20">
-              <HandHeart className="text-white w-8 h-8" />
+          <div className="glass-card rounded-xl group hover:bg-white/5 transition-all duration-500 border border-gold-400/30 relative transform md:-translate-y-4 shadow-[0_0_50px_rgba(201,169,101,0.1)] overflow-hidden">
+            <div className="absolute top-4 left-1/2 transform -translate-x-1/2 bg-gold-400 text-purple-950 text-[10px] font-bold uppercase px-4 py-1 tracking-widest rounded-full z-10">Recomendado</div>
+            <div className="relative h-48 overflow-hidden">
+              <img src="/images/2.jpg" alt="Masajes de relajación" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+              <div className="absolute inset-0 bg-gradient-to-t from-purple-950 to-transparent"></div>
             </div>
+            <div className="p-8">
             <h3 className="font-display text-xl text-white mb-4">Masajes de relajación profundo</h3>
             <p className="text-gray-400 font-light text-sm leading-relaxed mb-8">
               Un masaje premium y encantador para relajar mente y cuerpo con una de nuestras modelos terapeutas donde conectará contigo con total confianza.
@@ -57,13 +61,16 @@ const Services: React.FC = () => {
               <span className="text-3xl font-serif italic text-gold-400 text-glow">$250+</span>
               <a href="#contact" className="px-4 py-2 bg-pink-600/20 text-pink-400 hover:bg-pink-600 hover:text-white text-xs uppercase tracking-widest transition-all rounded-sm border border-pink-500/20">Conoce a las modelos</a>
             </div>
+            </div>
           </div>
 
           {/* Card 3 */}
-          <div className="glass-card p-10 rounded-xl group hover:bg-white/5 transition-all duration-500 border border-white/5 hover:border-pink-500/30">
-            <div className="w-16 h-16 rounded-full bg-gradient-to-br from-purple-900 to-black flex items-center justify-center mb-8 group-hover:scale-110 transition-transform duration-500 border border-gold-400/20">
-              <Home className="text-gold-400 w-8 h-8 group-hover:text-pink-500 transition-colors" />
+          <div className="glass-card rounded-xl group hover:bg-white/5 transition-all duration-500 border border-white/5 hover:border-pink-500/30 overflow-hidden">
+            <div className="relative h-48 overflow-hidden">
+              <img src="/images/1.jpg" alt="Cena romántica" className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" />
+              <div className="absolute inset-0 bg-gradient-to-t from-purple-950 to-transparent"></div>
             </div>
+            <div className="p-8">
             <h3 className="font-display text-xl text-white mb-4">Cena romántica</h3>
             <p className="text-gray-400 font-light text-sm leading-relaxed mb-8">
               Estás pensando en salir a cenar y quieres compañía de una modelo para pasar un momento agradable de risas y buena conversación donde ella tomará el papel y será más que una amiga.
@@ -71,6 +78,7 @@ const Services: React.FC = () => {
             <div className="flex items-end justify-between border-t border-white/10 pt-6">
               <span className="text-2xl font-serif italic text-gold-400">$300+</span>
               <a href="#contact" className="text-xs uppercase tracking-widest text-white hover:text-pink-500 transition-colors">Conoce a las modelos</a>
+            </div>
             </div>
           </div>
         </div>
